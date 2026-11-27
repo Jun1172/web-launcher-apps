@@ -3,7 +3,7 @@
 这是 WebLauncher 的业务应用源码仓库。Launcher 运行时、桌面 UI、runtime 和 Repo 客户端位于另一个仓库：
 
 ```text
-C:\Users\jun\Desktop\xieyi\web-launcher
+C:\Users\jun\Desktop\web-launcher\web-launcher
 ```
 
 本仓库只维护应用源码、应用资源和应用发布工具。
@@ -105,7 +105,7 @@ ln -s <本仓库目录>/apps/game <launcher目录>/apps/game
 启动 Launcher：
 
 ```powershell
-cd C:\Users\jun\Desktop\xieyi\web-launcher
+cd C:\Users\jun\Desktop\web-launcher\web-launcher
 python launcher.py
 ```
 
@@ -142,8 +142,8 @@ python publish.py apps/game/breakout --dry-run
 依赖 wheels 和 Launcher/runtime 的统一发布由主仓库执行：
 
 ```powershell
-cd C:\Users\jun\Desktop\xieyi\web-launcher
-python publish.py --launcher --build --auto-version --changelog "更新说明"
+cd C:\Users\jun\Desktop\web-launcher\web-launcher
+python publish.py --launcher --changelog "更新说明"
 ```
 
 ## 应用开发约定

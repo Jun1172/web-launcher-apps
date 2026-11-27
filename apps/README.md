@@ -85,7 +85,7 @@ ROS 应用可以使用 `apps/ros/shared_ros2.py` 中的共享能力；目标设�
 ## 本地测试
 
 ```powershell
-cd C:\Users\jun\Desktop\xieyi\web-launcher
+cd C:\Users\jun\Desktop\web-launcher\web-launcher
 python launcher.py
 ```
 
@@ -119,8 +119,8 @@ python publish.py apps/game/my-game --dry-run
 应用仓库只发布 App。Launcher、runtime 和 wheels 由主仓库发布：
 
 ```powershell
-cd C:\Users\jun\Desktop\xieyi\web-launcher
-python publish.py --launcher --build --auto-version --changelog "更新说明"
+cd C:\Users\jun\Desktop\web-launcher\web-launcher
+python publish.py --launcher --changelog "更新说明"
 ```
 
 ## 分组
