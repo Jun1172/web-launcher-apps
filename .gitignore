@@ -11,3 +11,5 @@ layout.json
 etws
 runtime
 wheels
+# 本机发布配置（含发布服务器等私有信息，勿入库）
+config.json
